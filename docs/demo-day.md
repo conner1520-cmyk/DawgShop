@@ -8,7 +8,7 @@ Demo Day is Tuesday, November 17, 1:15–2:35 p.m., in Studio 225. Live app: htt
 - [ ] **Sign in on your laptop and your phone**, and leave both signed in. Don't rely on getting a sign-up code email live.
 - [ ] **Keep a backup.** Take screenshots of Browse, a listing, Sell and Move-in on your phone in case the Wi-Fi fails.
 - [ ] **Practice the 90-second pitch out loud** with a timer, at least 3 times.
-- [ ] **Record the promo video** (script below). It isn't due until December 2, but it's easiest while everything is fresh.
+- [x] **Record the promo video** (script below). It isn't due until December 2, but it's easiest while everything is fresh.
 
 ## 90-second pitch (about 210 words)
 
@@ -64,5 +64,5 @@ Upload it to YouTube as **Unlisted**, then replace "_demo video link coming soon
 |---|---|
 | Final commit | https://github.com/conner1520-cmyk/DawgShop/releases/tag/entr5000-final |
 | Presentation page | https://github.com/conner1520-cmyk/DawgShop#readme |
-| Video | _add the unlisted YouTube link_ |
+| Video | https://youtu.be/yizCQylA500 |
 | Reflection | Google Doc shared with John (write this yourself) |

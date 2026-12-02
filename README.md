@@ -3,7 +3,10 @@
 **A marketplace for UGA students only.** Sign in with your @uga.edu email, then buy and sell with other verified students, including move-out stuff listed now for move-in later.
 
 **Try it:** [dawgshop-entr5000.vercel.app](https://dawgshop-entr5000.vercel.app) (needs a @uga.edu email)
-**Watch:** _demo video link coming soon_
+
+**Watch:** [DawgShop promo video](https://youtu.be/yizCQylA500) (about 1 minute)
+
+[![DawgShop promo video](https://img.youtube.com/vi/yizCQylA500/hqdefault.jpg)](https://youtu.be/yizCQylA500)
 
 Final project for ENTR 5000 (AI in Entrepreneurship), Fall 2026, by Conner Graham.
 
